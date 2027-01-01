@@ -7,7 +7,7 @@
     "node": ">=22.0.0"
   },
   "dependencies": {
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "scripts": {
     "fonts": "node scripts/fetch-fonts.cjs"
